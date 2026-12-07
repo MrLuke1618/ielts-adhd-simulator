@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Sniper Simulator",
+  "description": "Tactical ADHD-driven active IELTS trainer for Vinschool student Giang.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
